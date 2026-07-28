@@ -1,4 +1,5 @@
-Build a Large Language Model (From Scratch), by Sebastian Raschka
+Build a Large Language Model (From Scratch), by Sebastian Raschka, PhD, Assistant Professor of Statistics at UW-Madison focusing on machine learning and deep learning research.
+
 
 # 1. Understanding Large Language Models
 
